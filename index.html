@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dream Wedding Film — Free Consultation</title>
+  <meta name="description" content="Free 30-min Dream Wedding Film Consultation — personalized blueprint to make your wedding film feel like a Netflix-worthy premiere." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#ffffff; --text:#0f1724; --muted:#6b7280;
+      --accent:#ff6600; /* bright orange */
+      --accent-dark:#e65c00;
+      --card:#f8fafc; --radius:14px; --max:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+    .container{max-width:var(--max);margin:0 auto;padding:40px 20px}
+
+    /* HERO */
+    .hero{text-align:center;padding:60px 20px}
+    .callout{font-weight:900;font-size:36px;line-height:1.1;color:var(--accent);margin-bottom:20px}
+    @media(min-width:900px){.callout{font-size:48px}}
+    .headline{font-size:28px;line-height:1.3;font-weight:800;margin:18px auto;max-width:900px}
+    @media(min-width:900px){.headline{font-size:40px}}
+    .sub{color:var(--muted);font-size:18px;max-width:700px;margin:0 auto;margin-bottom:28px}
+
+    .cta-row{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;padding:18px 28px;font-weight:800;border-radius:12px;cursor:pointer;text-decoration:none;font-size:18px;transition:all 0.3s ease}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),var(--accent-dark));color:white;box-shadow:0 8px 30px rgba(255,102,0,.3)}
+    .btn-primary:hover{transform:scale(1.05)}
+    .btn-ghost{background:transparent;border:2px solid var(--accent);color:var(--accent)}
+    .btn-ghost:hover{background:var(--accent);color:white}
+    .note{font-size:14px;color:var(--muted);margin-top:10px}
+
+    /* FEATURES */
+    .features{display:grid;grid-template-columns:1fr;gap:20px;margin:50px 0}
+    @media(min-width:900px){.features{grid-template-columns:repeat(2,1fr)}}
+    .feature{display:flex;gap:16px;align-items:flex-start;background:var(--card);padding:24px;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,0.05);transition:transform .3s}
+    .feature:hover{transform:translateY(-5px)}
+    .feature h4{margin:0;font-size:20px;font-weight:700;color:var(--accent-dark)}
+    .feature p{margin:8px 0 0;color:var(--muted);font-size:16px}
+
+    /* STEPS */
+    .steps{display:flex;gap:20px;flex-wrap:wrap;align-items:center;justify-content:space-around;margin:50px 0}
+    .step{flex:1 1 200px;background:#fff;border-radius:14px;padding:24px;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,0.05)}
+    .step .num{width:60px;height:60px;border-radius:50%;display:inline-grid;place-items:center;font-weight:900;font-size:20px;background:var(--accent);color:#fff;margin-bottom:14px}
+    .step strong{font-size:18px;display:block;margin-bottom:6px}
+    .step p{margin:0;font-size:15px;color:var(--muted)}
+
+    /* BLUEPRINT */
+    .blueprint{display:flex;gap:18px;align-items:center;padding:28px;border-radius:16px;background:linear-gradient(180deg,rgba(255,102,0,.06), rgba(255,255,255,0));box-shadow:inset 0 -1px 0 rgba(255,102,0,.1);margin:40px 0}
+    .blueprint .title{font-weight:800;font-size:20px;color:var(--accent-dark)}
+    .small{font-size:15px;color:var(--muted)}
+
+    footer{margin-top:50px;padding:28px 0;text-align:center;color:var(--muted);font-size:14px}
+
+    /* Sticky CTA */
+    .sticky-cta{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:1000}
+    .sticky-cta a{padding:16px 24px;font-size:18px;border-radius:50px;background:linear-gradient(90deg,var(--accent),var(--accent-dark));color:#fff;text-decoration:none;font-weight:800;box-shadow:0 10px 30px rgba(255,102,0,.3);transition:transform .3s}
+    .sticky-cta a:hover{transform:scale(1.07)}
+
+    /* Animations */
+    [data-animate]{opacity:0;transform:translateY(30px);transition:all .8s ease}
+    [data-animate].visible{opacity:1;transform:translateY(0)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero" id="top">
+      <div class="callout" data-animate>For the Couple Who Refuses to Settle for Ordinary</div>
+      <h1 class="headline" data-animate>A Wedding Filmmaker with 10+ Years of Experience Will Reveal Every Little Secret So Your Wedding Film Feels Like A Netflix-Worthy Premiere You’ll Relive Forever.</h1>
+      <p class="sub" data-animate>The Dream Wedding Film Consultation™ (Valued at ₹25,000 — Yours FREE). On this 100% FREE 30-minute call you’ll get a personalized plan to turn your wedding into a timeless cinematic masterpiece.</p>
+
+      <div class="cta-row" data-animate>
+        <a class="btn btn-primary" id="open-booking" href="#">👉 Book My Free Consultation Now</a>
+        <a class="btn btn-ghost" href="#howitworks">How it works</a>
+      </div>
+      <div class="note">100% Free. No Commitment. 30-Minute 1-on-1 Zoom</div>
+    </header>
+
+    <!-- features -->
+    <section class="features" aria-label="What you'll discover">
+      <div class="feature" data-animate>
+        <div>
+          <h4>✅ The 3 “Must-Capture” Moments 9/10 Videographers Miss</h4>
+          <p>These emotional highlights transform a “nice video” into a timeless memory you’ll rewatch and still feel goosebumps.</p>
+        </div>
+      </div>
+
+      <div class="feature" data-animate>
+        <div>
+          <h4>❤️ The Story Only Your Wedding Can Tell</h4>
+          <p>We’ll deep-dive into your unique story and select the most emotional moments that make your film unforgettable.</p>
+        </div>
+      </div>
+
+      <div class="feature" data-animate>
+        <div>
+          <h4>💸 5 Costly Mistakes Couples Make — And How To Avoid Them</h4>
+          <p>Get the exact questions to ask and the traps to avoid so you won’t waste lakhs on a disappointing film.</p>
+        </div>
+      </div>
+
+      <div class="feature" data-animate>
+        <div>
+          <h4>📸 The Secret Shotlist That Guarantees Every Tear & Dance Move</h4>
+          <p>A checklist that ensures nothing important is missed—from proud glances to that one unforgettable move.</p>
+        </div>
+      </div>
+
+      <div class="feature" data-animate>
+        <div>
+          <h4>🎯 The Little-Known Trick That Makes You Look Natural On Camera</h4>
+          <p>Quick confidence hacks to make your footage feel candid, warm, and effortlessly authentic.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- blueprint -->
+    <section class="blueprint" aria-label="Blueprint takeaway" data-animate>
+      <div>
+        <div class="title">📄 Your Dream Film Blueprint™ (Personalized PDF Takeaway)</div>
+        <div class="small">At the end of the call you'll receive a step-by-step blueprint you can hand to any videographer to instantly upgrade your film.</div>
+      </div>
+    </section>
+
+    <!-- steps -->
+    <section id="howitworks" data-animate>
+      <h2 style="font-size:28px;margin-bottom:20px;color:var(--accent-dark)">How it works</h2>
+      <div class="steps" role="list">
+        <div class="step" role="listitem">
+          <div class="num">1</div>
+          <strong>Click the button</strong>
+          <p>Hit “Book My Free Consultation Now.”</p>
+        </div>
+        <div class="step" role="listitem">
+          <div class="num">2</div>
+          <strong>Choose your time slot</strong>
+          <p>Select a convenient 30-minute Zoom slot on Calendly.</p>
+        </div>
+        <div class="step" role="listitem">
+          <div class="num">3</div>
+          <strong>Get your personalized blueprint</strong>
+          <p>We’ll share secrets and send your Dream Film Blueprint™ after the call.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:40px" data-animate>
+      <h2 style="font-size:26px;color:var(--accent-dark)">Why are we giving this away for free?</h2>
+      <p style="color:var(--muted);max-width:700px;margin:0 auto">Because your wedding deserves to be unforgettable… and every couple should know how to make that happen.</p>
+    </section>
+
+    <div style="margin-top:40px;display:flex;gap:16px;flex-wrap:wrap;justify-content:center" data-animate>
+      <a class="btn btn-primary" id="final-cta" href="#">👉 Book My Free Dream Wedding Film Consultation Now</a>
+    </div>
+
+    <footer>
+      © <span id="year"></span> Dream Wedding Film Consultation — 100% Free 
+  </div>
+
+ 
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Reveal animation
+    const observer = new IntersectionObserver((entries)=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible');
+        }
+      });
+    },{threshold:0.1});
+
+    document.querySelectorAll('[data-animate]').forEach(el=>observer.observe(el));
+  </script>
+</body>
+</html>
